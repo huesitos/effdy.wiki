@@ -9,4 +9,7 @@ This hypothesis is related to the concept of strength of memory, which refers to
                                         t being time, and
                                         s being the relative strength of memory.
 
-While memory retention also depends on the difficulty of the learned material, its representations and physiological factors such as stress and sleep,  
+While memory retention also depends on the difficulty of the learned material and physiological factors such as stress and sleep, Ebbinghaus asserted that the strength of memory could be increased by better memory representations (e.g. with mnemonic techniques) and repetitions based on active recall (it should be spaced repetition). Thus, spending time each day to remember information, such as that for exams, will greatly decrease the effects of the forgetting curve. In fact, reviewing material in the first 24 hours after learning information is the optimum time to re-read notes and reduce the amount of knowledge forgotten.
+
+# Its application in the app #
+Based on the presented material, the app Effdy will aid the user to review the information in the most effective and optimal time intervals to ensure the memory retention specified by the user. This time interval will be calculated using the formula shown, and will update itself depending on the performance of the user.
