@@ -34,4 +34,10 @@ The **time_answering** field is actualized as follows:
 2. After the student flips the card to see the answer, the app calculates the difference between the starting time and the actual time after the flip.
 3. That difference is added to the **time_answering** field.
 
-### Reviewing a card
+### Reviewing a flashcard
+The number of flashcards that will be reviewed is calculated by counting all the cards with a review date less than or equal to today. In the same way, when a student starts reviewing a topic, all the cards that match this condition are pulled one by one and presented to her. When there are no more cards that fulfill the requisite, then the reviewing stops and the app goes to the topic's show page.
+
+While reviewing, the first thing that appears is the front side of the flashcard. The student can take as long as she wants answering the question. There is a helper textarea available in case the answer is too complicated to keep it all in memory. After she feels she recalls the answer correctly or realizes she doesn't know it, she can flip it by clicking the "Flip" button. The back side of the flashcard shows the correct answer. After comparing her answer with the correct answer, she can decide whether she answered it correctly or incorrectly. The meaning of these options is as follows:
+
+* When a flashcard is answered correctly it means that it was remembered with at least 80% of precision. Therefore, the flashcard is moved one level up, so that the next review date is further way.
+* When a flashcard is answered incorrectly, it means that most of its content or very important parts of it were forgotten. Therefore, the flashcard is moved on level down, so that the next review date is closer.
