@@ -16,4 +16,22 @@ While memory retention also depends on the difficulty of the learned material an
 Based on the presented material, the app Effdy will aid the user to review the information in the most effective and optimal time intervals to ensure the memory retention specified by the user. This time interval will be calculated using the formula shown, and will update itself depending on the performance of the user. Each flashcard has an assigned review date, while each topic has a specified retention percentage. The student may change R to any percentage she wants, but it defaults and is recommended to be at least 80%.
 
 ## Review scheduler
-The application provides the student with a "Review calendar" page. In this page the student can see what topics have cards with review date set to today, 
+The application provides the student with a "Review calendar" page. In this page the student can see what topics have cards with review date set to today or past their due date, how many cards she has to study for each topic, and an approximate of how much time it will take in minutes.
+
+### Approximated time of study
+
+The approximated time of study is calculated through the mean of the total amount of time it takes the student to review one card. The total amount of study time for that card is stored in the **time_answering** field of its card_statistic record. Then, the mean is the result of dividing that amount of time by the total amount of times the card has been answered. Finally, it is divided by 60 to convert it to minutes, as it is stored in seconds:
+
+    d = times_correct + times_incorrect
+    if d > 0
+        (time_answering / d) / 60
+    else
+        time_answering / 60
+
+The **time_answering** field is actualized as follows:
+
+1. When the student starts the review of one card, the application keeps record of the starting time.
+2. After the student flips the card to see the answer, the app calculates the difference between the starting time and the actual time after the flip.
+3. That difference is added to the **time_answering** field.
+
+### Reviewing a card
