@@ -15,8 +15,8 @@ While memory retention also depends on the difficulty of the learned material an
 ### Its application in the app
 Based on the presented material, the app Effdy will aid the user to review the information in the most effective and optimal time intervals to ensure the memory retention specified by the user. This time interval will be calculated using the formula shown, and will update itself depending on the performance of the user. Each flashcard has an assigned review date, while each topic has a specified retention percentage. The student may change R to any percentage she wants, but it defaults and is recommended to be at least 80%.
 
-## Review scheduler
-The application provides the student with a "Review calendar" page. In this page the student can see what topics have cards with review date set to today or past their due date, how many cards she has to study for each topic, and an approximate of how much time it will take in minutes.
+## Review calendar
+The application provides the student with a "Review calendar" page. In this page the student can see what topics have cards with review date set to today or past their due date, how many cards she has to study for each topic, and an approximate of how much time it will take in minutes. Only topics set for reviewing will appear in the review calendar.
 
 ### Approximated time of study
 
