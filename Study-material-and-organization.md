@@ -3,3 +3,4 @@ The ability to create flash cards is the main purpose of the app. These flash ca
 # Topics #
 To better organize the flash cards a topic must be created. Topics resemble card decks and serve the purpose of grouping together cards that contain directly related information. 
 # Subjects #
+Subjects is yet another way to organize the flash cards by grouping multiple related topics.
