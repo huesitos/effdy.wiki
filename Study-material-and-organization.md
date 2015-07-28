@@ -11,4 +11,4 @@ Each [topic](https://github.com/huesitos/effdy/blob/master/app/models/topic.rb) 
 ## Subjects
 Subjects is yet another way to organize the flashcards by grouping multiple related topics. This classification is greatly useful for a student user that wants to organize its flashcards into the classes he/she is taking during a certain semester.
 
-Each [subject](https://github.com/huesitos/effdy/blob/master/app/models/subject.rb) has a name and a code (subject ID). Like topics, subjects also have multiple [subject_configs](https://github.com/huesitos/effdy/blob/master/app/models/subject_config.rb) objects related to them, one for each collaborating user. Subjects can be archived, and can have an identifying color set by the user.
+Each [subject](https://github.com/huesitos/effdy/blob/master/app/models/subject.rb) has a name and a code. Like topics, subjects also have multiple [subject_configs](https://github.com/huesitos/effdy/blob/master/app/models/subject_config.rb) objects related to them, one for each collaborating user. Subjects can be archived, and can have an identifying color set by the user.
