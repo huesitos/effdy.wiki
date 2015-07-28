@@ -1,15 +1,19 @@
-# Background: Ebbinghaus Forgetting Curve #
+## Background: Ebbinghaus Forgetting Curve
 ![The Forgetting Curve](https://upload.wikimedia.org/wikipedia/commons/4/4e/ForgettingCurve.svg)
 
 Ebbinghaus' forgetting curve hypothesizes the decline of memory retention in time. Simply put, the curve illustrates how information is lost over time when there is no attempt to retain it by reviewing it. A typical graph of the forgetting curve purports to show that humans tend to halve their memory of newly learned knowledge in a matter of days or weeks unless they consciously review the learned material.
 
 This hypothesis is related to the concept of strength of memory, which refers to the durability that memory traces in the brain. The following formula roughly describes their relationship with memory retention:
-                                     * R = e^(-t/s) *,
-                                   with R being memory retention,
-                                        t being time, and
-                                        s being the relative strength of memory.
+
+    R = e^(-t/s)
+    with R being memory retention,
+    _t_ being time, and
+    _s_ being the relative strength of memory.
 
 While memory retention also depends on the difficulty of the learned material and physiological factors such as stress and sleep, Ebbinghaus asserted that the strength of memory could be increased by better memory representations (e.g. with mnemonic techniques) and repetitions based on active recall (it should be spaced repetition). Thus, spending time each day to remember information, such as that for exams, will greatly decrease the effects of the forgetting curve. In fact, reviewing material in the first 24 hours after learning information is the optimum time to re-read notes and reduce the amount of knowledge forgotten.
 
-# Its application in the app #
-Based on the presented material, the app Effdy will aid the user to review the information in the most effective and optimal time intervals to ensure the memory retention specified by the user. This time interval will be calculated using the formula shown, and will update itself depending on the performance of the user.
+### Its application in the app
+Based on the presented material, the app Effdy will aid the user to review the information in the most effective and optimal time intervals to ensure the memory retention specified by the user. This time interval will be calculated using the formula shown, and will update itself depending on the performance of the user. Each flashcard has an assigned review date, while each topic has a specified retention percentage. The student may change R to any percentage she wants, but it defaults and is recommended to be at least 80%.
+
+## Review scheduler
+The application provides the student with a "Review calendar" page. In this page the student can see what topics have cards with review date set to today, 
